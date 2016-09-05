@@ -1,4 +1,4 @@
-#### Define the overrides you'd like to make
+### Define the overrides you'd like to make
 
 Below we show how the plugin can be used to fix the typical problems we presented in the why is this plugin useful section above. In the examples below we use a plugin named "demo-plugin" that has the following configuration defined in its plugin.properties file:
 
@@ -22,7 +22,7 @@ APILocator.getPluginAPI().loadProperty("pluginId", "key")
 $pluginapitool.loadProperty('pluginId', 'key')
 ```
 
-#### Override order
+### Override order
 
 TODO: tips and tricks
 
@@ -50,6 +50,6 @@ Override order for host configuration:
 
 As you can see the tomcat/conf/applications/serverConfig.xml is always read last. So nothing can override the values that are defined in that file.
 
-#### Test your overrides using the portlet
+### Test your overrides using the portlet
 
 Try out some of the overrides we described above and use the portlet to see if everything works as expected.
