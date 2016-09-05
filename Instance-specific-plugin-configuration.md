@@ -1,4 +1,4 @@
-## Problem 1: instance specific plugin configuration
+## Instance specific plugin configuration
 
 Suppose we would like to override the value for testkey1 for this specific dotCMS instance. Create a file also named "plugin.properties" and place that in the folder /tomcat/conf/applications/[name of plugin]. In this example [name of plugin] is "demo-plugin" (the folder name of the plugin the property is defined in). Below is what we used in this example:
 
