@@ -1,5 +1,3 @@
-## Client specific plugin configuration
-
 Let's say that we'd like to define an override for the client with IP 10.211.55.2. We'll override the "testkey3" property of the "demo-plugin" plugin (see image above). To do this create another file named "plugin.properties" and place that in the folder /tomcat/conf/applications/[name of host]/[name of plugin]/[IP of client]. [name of host] and [name of plugin] are the same as in the previous example. [IP of client] is 10.211.55.2. Below is what we used in this example: 
 
 ```
