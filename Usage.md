@@ -92,9 +92,7 @@ Below is the result of this override (remember to click the flush button in the 
 
 ![](https://cloud.githubusercontent.com/assets/10976988/18240320/32b67f14-734b-11e6-8154-c1f61e95dc70.png)
 
-TODO tips and tricks section
-
-By default the configuration plugin only supports client overrides per host & plugin basis, so you cannot define an override for a specific client for all hosts in one place (like in the instance specfic override). However: adding this functionality is relatively simple and you can read more about it in the Tips and Tricks section.
+By default the configuration plugin only supports client overrides per host & plugin basis, so you cannot define an override for a specific client for all hosts in one place (like in the instance specfic override). However: adding this functionality is relatively simple and you can read more about it in the [Tips and Tricks section](https://github.com/isaaceindhoven/DotCMS-Configuration#-tips-and-tricks).
 
 The client specific overrides are only used if the global "environment" property defined in /tomcat/conf/applications/serverConfig.xml has the value DEV. This is because we only want to use client exceptions for development dotCMS instances to prevent production issues. See "host configuration" below for more information about this environment variable.
 
@@ -195,9 +193,7 @@ Below is the result of this override (remember to click the flush button in the 
 
 ## Override order
 
-TODO: tips and tricks
-
-It is possible to define an override rule for a property in both /tomcat/conf/applications/[name of plugin] and /tomcat/conf/applications/[name of host]/[name of plugin]. So which override will win? The default override order is straightforward and is listed below (a file lower in this list will override the files above it). You can change this order or even the location of the files yourself, see the Tips and Tricks section below for more info about how to do that.
+It is possible to define an override rule for a property in both /tomcat/conf/applications/[name of plugin] and /tomcat/conf/applications/[name of host]/[name of plugin]. So which override will win? The default override order is straightforward and is listed below (a file lower in this list will override the files above it). You can change this order or even the location of the files yourself, see the [Tips and Tricks section](https://github.com/isaaceindhoven/DotCMS-Configuration#-tips-and-tricks) for more info about how to do that.
 
 Override order for plugin configuration:
 
