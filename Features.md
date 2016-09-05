@@ -1,6 +1,6 @@
 The usefulness of this plugin is not always immediately clear. That is why we'll first look at the typical configuration problems that you run into as a dotCMS plugin developer. We'll later explain how each of these problems are solved by this plugin. 
 
-# Problem 1: instance specific plugin configuration
+## Problem 1: instance specific plugin configuration
 Suppose you work in a company that uses separate dotCMS instances for development (DEV), user acceptance testing (UAT) and production (PROD). Often you'll find that you need a slightly different plugin configuration for each instance. For example: the webservice backend that the plugin talks to is different on each server (you don't want the DEV instances to talk to the PROD backend) or other e-mail addresses must be used for sending out confirmation e-mails. To copy a new version of a plugin from DEV to UAT and from UAT to PROD would require a change in the configuration of that plugin each time. This process is extremely error prone: people forget to make the required changes and before you know it you'll have test data in your production system. Ideally you'd like to be able to set up the instance specific plugin configuration only once: when installing dotCMS, and copy and paste the entire plugin folder from one instance to the other without having to worry about forgetting to change the configuration after the copying. 
 
 
