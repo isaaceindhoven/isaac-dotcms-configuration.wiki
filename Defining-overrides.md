@@ -1,4 +1,4 @@
-## Define the overrides you'd like to make
+#### Define the overrides you'd like to make
 
 Below we show how the plugin can be used to fix the typical problems we presented in the why is this plugin useful section above. In the examples below we use a plugin named "demo-plugin" that has the following configuration defined in its plugin.properties file:
 
