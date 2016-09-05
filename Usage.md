@@ -2,16 +2,17 @@
 
 The configuration plugin comes with a portlet that makes it easy to check if your overrides are working. To enable the portlet you need to add it as a Tool to one of the dotCMS admin tabs. As an example let's pass it to the CMS Admin tab. To do this follow these steps:
 
-* Click on the "CMS Admin" tab and select the "Roles, Tabs & Tools" submenu. 
+* Click on the "System" tab and select the "Roles & Tabs" submenu. 
 * In the tree structure on the left, select the role that you would like to give this new tool to. In this example we'll choose "CMS Administrator" 
 * Click on the "CMS tabs" tab on the right of the tree menu. 
-* In the list below the tab doubleclick on the row that you want the tool to apear on. In this example we'll choose "CMS Admin". A popup will apear.
-* Open the "tools" pulldown menu in the popup and select the tool "Configuration Cache". This is the tool that this configuration plugin adds to dotCMS.
+* At the top-right corner click on "Create Custom Tab", a pop-up should appear.
+* Name and order the tab, and select the "Configuration Cache" tool from the tools drop-downlist.
+* Click on "Add" and finally hit "Save".
+* The tab should be added to the list of existing tabs.
+* Check the created tab from the list and click on "Save".
+* Refresh the page and the tab should be added to the dotCMS tabmenu.
 
 ![](https://cloud.githubusercontent.com/assets/10976988/18240093/e3c9c164-7349-11e6-9e27-f26458612d53.png)
-
-* Click on the "Add" button next to the pulldown menu.
-* Click on the "CMS Admin" tab again so the page refreshes. You'll see that the tool is added to the selected tab.
 
 The "Configuration Cache" portlet is a handy tool that lets you not only see what hosts and plugins contain what configuration settings, but also enables you to clear the configuration's cache. Because of performance the configuration plugin maintains a cache that must be cleared to see any changes that are made to the configuration files on disk. You do not need to restart dotCMS if you change any plugin's configuration on disk: just flush the cache and the changes will be loaded into memory immediately.
 
