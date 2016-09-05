@@ -10,7 +10,7 @@ Suppose you are developing a plugin that takes the information that a user posts
 ## Problem 3: client specific plugin configuration
 Suppose you are developing the external system (mentioned in the example above) that the dotCMS plugin will communicate with using webservice calls. If multiple developers are building the external system on their own machines then the dotCMS plugin (also mentioned above) will need a different URL for each developer. This is because the IP address in the webservice URL will need to point to the developer's local machine. This can be done by providing each developer with their own dotCMS instance, but that can be cumbersome. We would like to install one instance of dotCMS on some shared server and have each developer use that instance. DotCMS would have to have a way to let the plugin know to connect to the external system on the machine of the developer that is doing the testing. An extra benefit is that the frontend developers could work on that same server. All changes that they make to the site are immediately visible for all the developers of the external system when they do their testing.
 
-## Problem 4: complex plugin  configuration
+## Problem 4: complex plugin configuration
 Suppose your plugin needs a complex nested XML structure in its configuration. The default dotCMS configuration only allows name/value pairs in the "web-ext.xml" and "plugin.properties" configuration files, so this is not possible without losing semantics. How to solve this?
 
 ## Problem 5: host configuration
