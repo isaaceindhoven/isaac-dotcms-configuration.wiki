@@ -1,5 +1,3 @@
-## Host specific plugin configuration
-
 Let's say that we'd like to define an override for the host demo.dotcms.com. We'll override the "testkey2" property of the "demo-plugin" plugin (see image above). To do this create a file also named "plugin.properties" and place that in the folder /tomcat/conf/applications/[name of host]/[name of plugin]. In this example [name of host] is "demo.dotcms.com" (the value of the "host name" field of the host you want to create the override for). [name of plugin] again is "demo-plugin". Below is what we used in this example: 
 
 ```
